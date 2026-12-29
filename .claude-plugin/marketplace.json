@@ -1,0 +1,15 @@
+{
+  "name": "browserstack",
+  "owner": {
+    "name": "BrowserStack",
+    "email": "support@browserstack.com"
+  },
+  "description": "BrowserStack workflow skills on the hosted BrowserStack MCP server.",
+  "plugins": [
+    {
+      "name": "browserstack",
+      "source": "./",
+      "description": "End-to-end BrowserStack workflows for your AI agent, starting with Test Management, on the hosted BrowserStack MCP server."
+    }
+  ]
+}

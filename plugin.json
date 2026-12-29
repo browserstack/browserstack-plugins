@@ -1,0 +1,44 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "browserstack",
+  "version": "0.1.0",
+  "description": "End-to-end BrowserStack workflows for your AI agent, starting with Test Management, on the hosted BrowserStack MCP server.",
+  "author": {
+    "name": "BrowserStack",
+    "url": "https://www.browserstack.com",
+    "email": "support@browserstack.com"
+  },
+  "homepage": "https://www.browserstack.com/docs/browserstack-mcp-server",
+  "repository": "https://github.com/browserstack/browserstack-plugins",
+  "license": "AGPL-3.0-only",
+  "keywords": [
+    "browserstack",
+    "testing",
+    "test management",
+    "test reporting",
+    "test plans",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "BrowserStack",
+        "shortDescription": "Run end-to-end BrowserStack testing workflows from ChatGPT.",
+        "developerName": "BrowserStack",
+        "websiteURL": "https://www.browserstack.com",
+        "privacyPolicyURL": "https://www.browserstack.com/privacy",
+        "termsOfServiceURL": "https://www.browserstack.com/terms",
+        "logo": "./assets/logo.png"
+      },
+      "auth": {
+        "type": "oauth",
+        "authorizationUrl": "https://mcp.browserstack.com/auth/oauth2/authorize",
+        "tokenUrl": "https://mcp.browserstack.com/auth/oauth2/token",
+        "registrationUrl": "https://mcp.browserstack.com/auth/oauth2/register",
+        "client": {
+          "mode": "dcr"
+        }
+      }
+    }
+  }
+}
